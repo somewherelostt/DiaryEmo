@@ -25,6 +25,7 @@ The neobrutalism design came from a desire to make something bold and honest. No
 ![alt text](207shots_so.png)
 Some entries are two sentences. Some are essays. But every time, the colors shift and the app listens. If this helps even one other person feel less alone when they're writing, then the late nights were worth it.
 ![alt text](813shots_so.png)
+
 ## Features
 
 - **Real-time Mood Detection**: Groq AI (Llama 3.3 70B) analyzes text and shifts background colors
@@ -83,8 +84,8 @@ dearDiary/
 ### Installation
 
 ```bash
-git clone https://github.com/somewherelostt/DearDiary.git
-cd DearDiary
+git clone https://github.com/somewherelostt/DiaryEmo.git
+cd DiaryEmo
 npm install
 ```
 
@@ -120,4 +121,4 @@ MIT License - see [LICENSE](LICENSE)
 
 ---
 
-**[Live Demo](https://deardiary.maazx.dev)** | **[GitHub](https://github.com/somewherelostt/DearDiary)**
+**[Live Demo](https://deardiary.maazx.dev)** | **[GitHub](https://github.com/somewherelostt/DiaryEmo)**
